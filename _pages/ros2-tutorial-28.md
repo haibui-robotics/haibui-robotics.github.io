@@ -5,7 +5,7 @@ permalink: /posts/2026/11/ros2-tutorial-28/
 author_profile: true
 ---
 
-[⬅ Quay lại bài: Động học, Odometry và Điều khiển Robot (ros2_control)](/posts/2026/11/dong-hoc-odometry-ros2-control/) | [Bài tiếp: Tutorial 30 - Giới thiệu ros2_control & Bộ điều khiển ➡](/posts/2026/11/ros2-tutorial-30/)
+[⬅ Quay lại bài: Động học, Odometry và Điều khiển Robot (ros2_control)](/posts/2026/11/dong-hoc-odometry-ros2-control/) | [Bài tiếp: Tutorial 29 - Toán học Động học Robot (Kinematics) ➡](/posts/2026/11/ros2-tutorial-29/)
 
 ---
 
@@ -394,4 +394,4 @@ if __name__ == '__main__':
 
 ---
 
-[⬅ Quay lại bài: Động học, Odometry và Điều khiển Robot (ros2_control)](/posts/2026/11/dong-hoc-odometry-ros2-control/) | [Bài tiếp: Tutorial 30 - Giới thiệu ros2_control & Bộ điều khiển ➡](/posts/2026/11/ros2-tutorial-30/)
+[⬅ Quay lại bài: Động học, Odometry và Điều khiển Robot (ros2_control)](/posts/2026/11/dong-hoc-odometry-ros2-control/) | [Bài tiếp: Tutorial 29 - Toán học Động học Robot (Kinematics) ➡](/posts/2026/11/ros2-tutorial-29/)
